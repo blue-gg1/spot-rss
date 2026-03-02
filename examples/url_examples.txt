@@ -1,0 +1,3 @@
+https://podcast.voice.api.bbci.co.uk/rss/audio/p002vsmz?api_key=Wbek5zSqxz0Hk1blo5IBqbd9SCWIfNbT
+https://www.hellointernet.fm/podcast?format=rss
+https://2.5admins.com/feed/podcast

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>BBC News</title>
+    <link>http://www.bbc.co.uk/programmes/p002vsmz</link>
+    <description>The latest five minute news bulletin from BBC World Service.</description>
+    <itunes:summary>The latest five minute news bulletin from BBC World Service.</itunes:summary>
+    <itunes:author>BBC World Service</itunes:author>
+    <itunes:owner>
+      <itunes:name>BBC</itunes:name>
+      <itunes:email>RadioMusic.Support@bbc.co.uk</itunes:email>
+    </itunes:owner>
+    <language>en</language>
+    <image>
+      <url>https://ichef.bbci.co.uk/images/ic/raw/p0839r65.jpg</url>
+      <title>BBC News</title>
+      <link>http://www.bbc.co.uk/programmes/p002vsmz</link>
+    </image>
+    <itunes:image href="https://ichef.bbci.co.uk/images/ic/raw/p0839r65.jpg"/>
+    <copyright>(C) BBC 2026</copyright>
+    <itunes:category text="News &amp; Politics"/>
+    <itunes:explicit>no</itunes:explicit>
+    <ttl>30</ttl>
+    <item>
+      <guid isPermaLink="false">urn:bbc:podcast:w172zwx4wqj8j66</guid>
+      <title>02/03/2026 08:01 GMT</title>
+      <description>The latest five minute news bulletin from BBC World Service.</description>
+      <itunes:subtitle>The latest five minute news bulletin from BBC World Service.</itunes:subtitle>
+      <itunes:summary>The latest five minute news bulletin from BBC World Service.</itunes:summary>
+      <itunes:explicit>clean</itunes:explicit>
+      <itunes:author>BBC World Service</itunes:author>
+      <link>http://www.bbc.co.uk/programmes/w172zwx4wqj8j66</link>
+      <itunes:duration>300</itunes:duration>
+      <pubDate>Mon, 02 Mar 2026 08:06:00 GMT</pubDate>
+      <enclosure url="https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download/proto/https/vpid/w1msl7j04klkjtx.mp3" length="5000000" type="audio/mpeg"/>
+    </item>
+  </channel>
+</rss>
